@@ -1,0 +1,14 @@
+streamlit>=1.36.0
+nltk
+scikit-learn
+PyPDF2
+transformers
+torch
+torchaudio
+soundfile
+pandas
+matplotlib
+seaborn
+SpeechRecognition
+gTTS
+googletrans==4.0.0-rc1
